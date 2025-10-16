@@ -1,0 +1,22 @@
+<div id="<%= dom_id todo_item %>">
+  <p>
+    <strong>Title:</strong>
+    <%= todo_item.title %>
+  </p>
+
+  <p>
+    <strong>Description:</strong>
+    <%= todo_item.description %>
+  </p>
+
+  <p>
+    <strong>Status:</strong>
+    <%= todo_item.status %>
+  </p>
+
+  <p>
+    <strong>Finished At:</strong>
+    <%= todo_item.finished_at&.strftime("%d/%m/%Y") %>
+  </p>
+
+</div>
